@@ -20,7 +20,6 @@ def estimate_pi(N):
             outer_x.append(x)
             outer_y.append(y)
 
-
     pi_estimate = (inside_circle/N)*4
 
     plt.figure(figsize = [5, 5])
@@ -35,5 +34,5 @@ def estimate_pi(N):
     # print(x, y)
     return pi_estimate
 
-pi_estimation = estimate_pi(10000)
+pi_estimation = estimate_pi(50000)
 print(f"Estimated value of Pi: {pi_estimation}")
